@@ -67,7 +67,7 @@ Loop:
   System design     Lena  candidate 16:20 IST-17:05 IST   UTC 10:50
   Hiring manager    Maya  candidate 17:15 IST-17:45 IST   UTC 11:45
 
-Lena cancels. Rescheduled (only that slot changes):
+Lena cancels. Rescheduled. Candidate keeps the same times; panelists are reshuffled only where needed:
   Recruiter screen  Sam   candidate 14:30 IST-15:00 IST   UTC 09:00
   Coding            Ravi  candidate 15:10 IST-16:10 IST   UTC 09:40
   System design     Maya  candidate 16:20 IST-17:05 IST   UTC 10:50

@@ -19,4 +19,4 @@ def show(s):
         print(f"  {stage:17} {who:5} candidate {fmt(a, candidate['tz'])}-{fmt(b, candidate['tz'])}   UTC {a:%H:%M}")
 print("Loop:"); show(s)
 canc = s[2][1]
-print(f"\n{canc} cancels. Rescheduled (only that slot changes):"); show(reschedule(loop, candidate, panel, s, canc))
+print(f"\n{canc} cancels. Rescheduled. Candidate keeps the same times; panelists are reshuffled only where needed:"); show(reschedule(loop, candidate, panel, s, canc))
