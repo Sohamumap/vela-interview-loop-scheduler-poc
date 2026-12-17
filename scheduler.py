@@ -25,7 +25,7 @@ def solve(loop, candidate, panel, day_utc, gap=timedelta(minutes=10), fixed=None
     t = day_utc
     end_of_day = day_utc + timedelta(hours=24)
     while t < end_of_day:
-        result, cur, ok, used = [], t, True, set()
+        result, cur, ok, used = [], t, True, {name for name, _ in fixed.values()}
         for i, stage in enumerate(loop):
             dur = timedelta(minutes=stage["minutes"])
             if i in fixed:

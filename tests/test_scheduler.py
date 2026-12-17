@@ -26,3 +26,10 @@ def test_reschedule_keeps_other_slots():
 
 def test_impossible_returns_none():
     assert solve([{"name": "z", "skill": "nobody", "minutes": 30}], C, P, d(0)) is None
+
+def test_reschedule_never_double_books():
+    p = [dict(P[0], skills=["x", "y"]), P[1]]
+    s = solve(L, C, p, d(0))
+    r = reschedule(L, C, p + [dict(P[2], skills=["y"])], s, s[1][1])
+    names = [x[1] for x in r]
+    assert len(names) == len(set(names))

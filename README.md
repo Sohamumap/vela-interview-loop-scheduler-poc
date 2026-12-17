@@ -55,7 +55,7 @@ Needs Python 3.10 or newer. No other packages are needed except `pytest` for the
 
 ```bash
 python3 demo.py          # runs the end-to-end demo on the sample data
-python3 -m pytest -q     # runs the tests (4 passed)
+python3 -m pytest -q     # runs the tests (5 passed)
 ```
 
 ## Demo output
@@ -71,7 +71,7 @@ Lena cancels. Rescheduled (only that slot changes):
   Recruiter screen  Sam   candidate 14:30 IST-15:00 IST   UTC 09:00
   Coding            Ravi  candidate 15:10 IST-16:10 IST   UTC 09:40
   System design     Maya  candidate 16:20 IST-17:05 IST   UTC 10:50
-  Hiring manager    Maya  candidate 17:15 IST-17:45 IST   UTC 11:45
+  Hiring manager    Tom   candidate 17:15 IST-17:45 IST   UTC 11:45
 ```
 
 ## What's in the repo
